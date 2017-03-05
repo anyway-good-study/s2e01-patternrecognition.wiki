@@ -16,4 +16,5 @@
 | 21장 (42p) | 혼성 모델 | 2017.08.07 |
 
 # 참고자료
-- Markdown table 자동 생성 (http://www.tablesgenerator.com/markdown_tables)
+- [패턴인식 책 요약자료](http://ryan0802.tistory.com/100)
+- [Markdown table 자동 생성](http://www.tablesgenerator.com/markdown_tables)

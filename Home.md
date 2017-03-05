@@ -14,3 +14,6 @@
 | 10장 (48p) | 군집화 | 2017.07.10 |
 | 11장 (44p) | 최적화 알고리즘 | 2017.07.24 |
 | 21장 (42p) | 혼성 모델 | 2017.08.07 |
+
+# 참고자료
+- Markdown table 자동 생성 (http://www.tablesgenerator.com/markdown_tables)

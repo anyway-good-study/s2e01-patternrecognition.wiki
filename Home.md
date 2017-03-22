@@ -4,8 +4,8 @@
 | ---: | :---: | :---: |
 | 1장 (27p) | [소개](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/1%EC%9E%A5.-%EC%86%8C%EA%B0%9C) | 2017.03.06 |
 | 2장 (38p) | [베이시언 결정 이론](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/2%EC%9E%A5.-%EB%B2%A0%EC%9D%B4%EC%8B%9C%EC%96%B8-%EA%B2%B0%EC%A0%95-%EC%9D%B4%EB%A1%A0) | 2017.03.20 |
-| 3장 (31p) | 확률 분포 추정 | 2017.04.03 |
-| 4장 (42p) | 신경망 | 2017.04.17 |
+| 3장 (31p) | [확률 분포 추정](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/3%EC%9E%A5.-%ED%99%95%EB%A5%A0-%EB%B6%84%ED%8F%AC-%EC%B6%94%EC%A0%95) | 2017.04.03 |
+| 4장 (42p) | [신경망](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/4%EC%9E%A5.-%EC%8B%A0%EA%B2%BD%EB%A7%9D) | 2017.04.17 |
 | 5장 (38p) | SVM | 2017.05.02 |
 | 6장 (34p) | 질적 분류 | 2017.05.15 |
 | 7장 (48p) | 순차 데이터의 인식 | 2017.05.29 |

@@ -15,6 +15,11 @@
 | 11장 (44p) | 최적화 알고리즘 | 2017.07.24 |
 | 12장 (42p) | 혼성 모델 | 2017.08.07 |
 
+# 참여자
+- Nathaniel [nathanielyjang@gmail.com]
+- Murray
+- Joanne
+
 # 참고자료
 - [패턴인식 책 요약자료](http://ryan0802.tistory.com/100)
 - [Markdown table 자동 생성](http://www.tablesgenerator.com/markdown_tables)

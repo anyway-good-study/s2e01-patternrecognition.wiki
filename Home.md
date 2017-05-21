@@ -6,7 +6,7 @@
 | 2장 (38p) | [베이시언 결정 이론](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/2%EC%9E%A5.-%EB%B2%A0%EC%9D%B4%EC%8B%9C%EC%96%B8-%EA%B2%B0%EC%A0%95-%EC%9D%B4%EB%A1%A0) | 2017.03.20 |
 | 3장 (31p) | [확률 분포 추정](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/3%EC%9E%A5.-%ED%99%95%EB%A5%A0-%EB%B6%84%ED%8F%AC-%EC%B6%94%EC%A0%95) | 2017.04.06 |
 | 4장 (42p) | [신경망](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/4%EC%9E%A5.-%EC%8B%A0%EA%B2%BD%EB%A7%9D) | 2017.04.17 |
-| 5장 (38p) | [SVM](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/5%EC%9E%A5.-SVM) | 2017.05.15 |
+| 5장 (38p) | [SVM](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/5%EC%9E%A5.-SVM) | 2017.05.23 |
 | 6장 (34p) | [질적 분류](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/6%EC%9E%A5.-%EC%A7%88%EC%A0%81-%EB%B6%84%EB%A5%98) | 2017.05.29 |
 | 7장 (48p) | 순차 데이터의 인식 | 2017.06.12 |
 | 8장 (46p) | 특징 추출 | 2017.06.26 |
@@ -23,3 +23,4 @@
 # 참고자료
 - [패턴인식 책 요약자료](http://ryan0802.tistory.com/100)
 - [Markdown table 자동 생성](http://www.tablesgenerator.com/markdown_tables)
+- [LaTeX 수식 입력기](https://www.codecogs.com/latex/eqneditor.php)

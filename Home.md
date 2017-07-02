@@ -10,7 +10,7 @@
 | 6장 (34p) | [질적 분류](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/6%EC%9E%A5.-%EC%A7%88%EC%A0%81-%EB%B6%84%EB%A5%98) | 2017.05.29 |
 | 7장 (48p) | [순차 데이터의 인식](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/7%EC%9E%A5.-%EC%88%9C%EC%B0%A8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9D%B8%EC%8B%9D) | 2017.06.12 |
 | 8장 (46p) | [특징 추출](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/8%EC%9E%A5.-%ED%8A%B9%EC%A7%95-%EC%B6%94%EC%B6%9C) | 2017.06.26 |
-| 9장 (22p) | 특징 선택 | 2017.07.10 |
+| 9장 (22p) | [특징 선택](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/9%EC%9E%A5.-%ED%8A%B9%EC%A7%95-%EC%84%A0%ED%83%9D) | 2017.07.10 |
 | 10장 (48p) | 군집화 | 2017.07.24 |
 | 11장 (44p) | 최적화 알고리즘 | 2017.08.07 |
 | 12장 (42p) | 혼성 모델 | 2017.08.21 |

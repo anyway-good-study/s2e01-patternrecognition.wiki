@@ -12,8 +12,7 @@
 | 8장 (46p) | [특징 추출](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/8%EC%9E%A5.-%ED%8A%B9%EC%A7%95-%EC%B6%94%EC%B6%9C) | 2017.06.26 |
 | 9장 (22p) | [특징 선택](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/9%EC%9E%A5.-%ED%8A%B9%EC%A7%95-%EC%84%A0%ED%83%9D) | 2017.07.17 |
 | 10장 (48p) | [군집화](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/10%EC%9E%A5.-%EA%B5%B0%EC%A7%91%ED%99%94) | 2017.07.31 |
-| 11장 (44p) | 최적화 알고리즘 | 2017.08.18 |
-| 12장 (42p) | 혼성 모델 | |
+| 11장 (44p) | [최적화 알고리즘](https://github.com/anyway-good-study/s2e01-patternrecognition/wiki/11%EC%9E%A5.-%EC%B5%9C%EC%A0%81%ED%99%94-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98) | 2017.08.18 |
 
 # 참여자
 - Nathaniel [nathanielyjang@gmail.com]
